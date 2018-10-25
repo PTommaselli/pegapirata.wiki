@@ -1,0 +1,1 @@
+Foi revisado os User Stories para analisar se tudo estava como o que todos queria e definido novas para o desenvolvimento para a proxima semana assim como o poker e o que cada integrante irá desenvolver 
