@@ -1,4 +1,4 @@
-**porker**........**relação**
+**porker**. . . . . . . .**relação**
 - 0 ------ não é necessário
  - 0,5 ---- 0,5 período
  - 1 ------ 1 período
